@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Movimientos Pokemon</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+<h1>Elige un pokemon</h1>
+<input type="text" id="buscadorPokemon" placeholder="Buscar pokemon...">
+<select id="selectorPokemon">
+    <option disabled selected>...Cargando Pokemon...</option>
+</select>
+<h2 id="nombre"></h2>
+<div id="contenedorImgStats">
+<div id="imagenes">
+<img id="foto"/>
+<img id="foto2"/>
+<img id="foto3"/>
+</div>
+<div id="divStatsBase">
+</div>
+</div>
+
+<div id="divRatio">
+    <h2>Ratio de captura</h2>
+    <ul id="ratioLista"></ul>
+</div>
+<div id="divEvoluciones">
+    <h2>Evoluciones</h2>
+    <ul id="listaEvoluciones"></ul>
+</div>
+<h2>Localizacion</h2>
+<div id="localizacion"></div>
+<div id="divmovimientos">
+    <h2 id="tituloMovimientos"></h2>
+    <div id="contenedor">
+        <ul id="movimientos"></ul>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

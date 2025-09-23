@@ -77,13 +77,20 @@
        margin:10px;
     }
 
+    .nombreEvolucion{
+      cursor:pointer;
+    }
+
 
 
 
     #movimientos {
       list-style: none;
       padding: 0;
-      max-width: 500px;
+      max-width: 100%;
+      gap: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     }
 
     #movimientos li {
@@ -96,7 +103,6 @@
 
     #movimientos li strong {
       color: #007bff;
-      display: block;
       margin-bottom: 0.25rem;
     }
 
@@ -112,7 +118,13 @@
 
     #localizacion {
   margin-top: 1.5rem;
-  max-width: 450px;
+  max-width: 100%;
+}
+
+#localizacion ul{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;  
 }
 
 /* Caja individual por ruta */
@@ -122,7 +134,6 @@
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.05);
   transition: box-shadow 0.3s ease;
-  margin-bottom: 0.75rem;
   padding: 0.75rem;
   cursor: pointer;
 }
